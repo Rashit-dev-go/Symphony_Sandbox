@@ -42,3 +42,14 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 # Symphony_Sandbox
 # Symphony_Sandbox
 # Symphony_Sandbox
+
+## Temperature converter
+
+Run `python3 temperature.py VALUE c2f` to convert Celsius to Fahrenheit or
+`python3 temperature.py VALUE f2c` to convert Fahrenheit to Celsius.
+
+```sh
+python3 temperature.py 0 c2f   # 32
+python3 temperature.py 32 f2c  # 0
+python3 -m unittest discover -v
+```
