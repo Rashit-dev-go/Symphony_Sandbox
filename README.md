@@ -36,6 +36,29 @@ help with the setup:
 
 ---
 
+## Консольный калькулятор
+
+Нужен Python 3. Дополнительных зависимостей нет. Выполняйте команды из корня
+репозитория, передавая первое число, операцию и второе число. Для дробных чисел
+используйте точку, а `'*'` заключайте в кавычки, чтобы оболочка не раскрыла его
+как шаблон имён файлов.
+
+```bash
+python3 calculator.py 2 + 3
+python3 calculator.py 2 - 5
+python3 calculator.py -2 '*' 1.5
+python3 calculator.py 7 / 2
+```
+
+При делении на ноль, например `python3 calculator.py 7 / 0`, калькулятор
+выводит сообщение об ошибке в stderr и завершается с кодом `1`.
+
+Запуск модульных тестов `unittest`:
+
+```bash
+python3 -m unittest discover -v
+```
+
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
